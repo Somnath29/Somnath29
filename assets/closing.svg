@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Let's Build Something Meaningful">
+  <defs>
+    <linearGradient id="closeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#141922"/>
+      <stop offset="100%" stop-color="#1F120A"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F97316" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="closeClip">
+      <rect x="2" y="2" width="1196" height="156" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#closeClip)">
+    <rect width="1200" height="160" fill="url(#closeBg)"/>
+
+    <!-- Animated Wave Accent -->
+    <path fill="#F97316" fill-opacity="0.12">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,122 C320,96 640,148 960,116 C1080,104 1150,120 1200,112 L1200,160 L0,160 Z;
+                M0,114 C340,144 680,96 980,124 C1090,134 1160,108 1200,120 L1200,160 L0,160 Z;
+                M0,122 C320,96 640,148 960,116 C1080,104 1150,120 1200,112 L1200,160 L0,160 Z"/>
+    </path>
+
+    <!-- Sweeping Top Light Line -->
+    <rect x="-320" y="2" width="320" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" values="-320;1200" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Main Closing Typography -->
+    <text x="600" y="76" text-anchor="middle" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="2.5">LET'S BUILD SOMETHING MEANINGFUL.</text>
+    <text x="600" y="110" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1">FULL-STACK ENGINEERING  ·  OPEN TO INTERNSHIPS &amp; COLLABORATION</text>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="156" rx="16" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>
