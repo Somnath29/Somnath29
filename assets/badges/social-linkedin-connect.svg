@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201.0" height="28" viewBox="0 0 201.0 28" role="img" aria-label="LINKEDIN: CONNECT">
+  <title>LINKEDIN: CONNECT</title>
+  <defs><clipPath id="clip_1"><rect x="0" y="0" width="201.0" height="28" rx="4"/></clipPath></defs>
+  <g clip-path="url(#clip_1)">
+    <rect x="0" y="0" width="111.4" height="28" fill="#F97316"/>
+    <rect x="111.4" y="0" width="89.6" height="28" fill="#161B22"/>
+  </g>
+  <rect x="0.5" y="0.5" width="200.0" height="27" rx="4" fill="none" stroke="#30363D" stroke-width="0.8" stroke-opacity="0.7"/>
+  <g transform="translate(10.00,7.00) scale(0.10938)" fill="#FFFFFF"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></g>
+  <text x="66.19" y="17.8" fill="#FFFFFF" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">LINKEDIN</text>
+  <text x="156.20" y="17.8" fill="#F0F6FC" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">CONNECT</text>
+</svg>

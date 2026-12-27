@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90.1" height="32" viewBox="0 0 90.1 32" role="img" aria-label="NEON">
+  <title>NEON</title>
+  <rect x="0.5" y="0.5" width="89.1" height="31" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <g transform="translate(11.00,8.50) scale(0.62500)" fill="#F97316"><path d="M24 0V24l-9.365-8.045V24H0V0ZM2.942 21.087h8.751V9.563l9.365 8.204V2.919L2.942 2.914Z"/></g>
+  <text x="56.05" y="20.2" fill="#F0F6FC" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="0.7">NEON</text>
+</svg>
