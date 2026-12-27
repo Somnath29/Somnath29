@@ -80,7 +80,7 @@ I care deeply about clean architecture, strong backend fundamentals, and solving
         <img src="./assets/badges/proj-llama.svg" alt="LLaMA 3.1 8B" />
       </p>
       <p>
-        <a href="https://github.com/Somnath29/AI-Passive-Income-Advisor"><strong>Repository ↗</strong></a>
+        <a href="https://github.com/Somnath29/AI-Passive-Income-Advisor"><strong>Repository ↗</strong></a> · <a href="https://ai-passive-income-advisor.onrender.com/"><strong>Live Demo ↗</strong></a>
       </p>
     </td>
   </tr>
